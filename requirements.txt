@@ -1,0 +1,10 @@
+langchain
+langchain-community
+langchain-core
+langchain-text-splitters
+langchain-groq
+python-dotenv
+fastapi
+langserve
+sse_starlette
+uvicorn

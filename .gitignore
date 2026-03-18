@@ -1,0 +1,10 @@
+# local env
+.env
+
+# python cache
+__pycache__/
+*.py[cod]
+
+# venv
+venv/
+.venv/
